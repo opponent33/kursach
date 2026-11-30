@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тёплый Мякиш — свежий хлеб и выпечка с доставкой по району</title>
+  <meta name="description" content="Мини-пекарня «Тёплый Мякиш»: ремесленный хлеб, круассаны, десерты. Печём каждое утро без консервантов. Доставка по району за 60 минут. Предзаказ на завтра.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <svg class="header__logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="18" cy="18" r="16" fill="#C1662F"/>
+          <path d="M10 20c0-4 3-8 8-8s8 4 8 8" stroke="#FFFDF9" stroke-width="2" stroke-linecap="round"/>
+          <path d="M12 22c0-2.5 2.5-5 6-5s6 2.5 6 5" stroke="#F7EFE3" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="15" cy="18" r="1" fill="#FFFDF9"/>
+          <circle cx="21" cy="18" r="1" fill="#FFFDF9"/>
+          <circle cx="18" cy="16" r="1" fill="#FFFDF9"/>
+        </svg>
+        <span>Тёплый Мякиш</span>
+      </a>
+
+      <nav class="header__nav">
+        <a href="index.html" class="header__nav-link">Главная</a>
+        <a href="catalog.html" class="header__nav-link">Каталог</a>
+        <a href="subscription.html" class="header__nav-link">Подписка</a>
+        <a href="about.html" class="header__nav-link">О нас</a>
+        <a href="faq.html" class="header__nav-link">FAQ</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+74951234567" class="header__phone">+7 (495) 123-45-67</a>
+        <a href="cart.html" class="header__cart-btn" aria-label="Корзина">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="header__cart-count">0</span>
+        </a>
+        <button class="burger" aria-label="Открыть меню" aria-expanded="false">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Мобильное меню -->
+  <div class="mobile-menu" role="dialog" aria-label="Меню навигации">
+    <div class="mobile-menu__panel">
+      <button class="mobile-menu__close" aria-label="Закрыть меню">✕</button>
+      <a href="index.html" class="mobile-menu__link">Главная</a>
+      <a href="catalog.html" class="mobile-menu__link">Каталог</a>
+      <a href="subscription.html" class="mobile-menu__link">Подписка</a>
+      <a href="about.html" class="mobile-menu__link">О нас</a>
+      <a href="faq.html" class="mobile-menu__link">FAQ</a>
+      <a href="cart.html" class="mobile-menu__link">Корзина</a>
+      <a href="tel:+74951234567" class="mobile-menu__link">📞 +7 (495) 123-45-67</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero секция -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__inner">
+          <div class="hero__content">
+            <h1 class="hero__title">Свежий хлеб к&nbsp;вашему завтраку</h1>
+            <p class="hero__subtitle">Печём каждое утро из натуральных ингредиентов. Без консервантов, улучшителей и&nbsp;разрыхлителей. Доставка тёплого хлеба по&nbsp;району за&nbsp;60&nbsp;минут.</p>
+            <div class="hero__actions">
+              <a href="catalog.html" class="btn btn--primary btn--large">В каталог</a>
+              <a href="cart.html" class="btn btn--secondary btn--large">Предзаказ на завтра</a>
+            </div>
+          </div>
+          <div class="hero__image">
+            <img src="images/hero.svg" alt="Свежий хлеб и выпечка из пекарни Тёплый Мякиш" width="400" height="300">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title">Почему выбирают нас</h2>
+        <div class="advantages">
+          <div class="advantage-card">
+            <div class="advantage-card__icon">🌅</div>
+            <h3 class="advantage-card__title">Печём каждое утро</h3>
+            <p class="advantage-card__text">Наша печь запускается в 4 утра, чтобы к открытию всё было свежим и ароматным</p>
+          </div>
+          <div class="advantage-card">
+            <div class="advantage-card__icon">🌿</div>
+            <h3 class="advantage-card__title">Без консервантов</h3>
+            <p class="advantage-card__text">Только мука, вода, соль и закваска. Никаких улучшителей и разрыхлителей</p>
+          </div>
+          <div class="advantage-card">
+            <div class="advantage-card__icon">🚲</div>
+            <h3 class="advantage-card__title">Доставка за 60 минут</h3>
+            <p class="advantage-card__text">Курьер привезёт заказ тёплым по району. Самовывоз — бесплатно</p>
+          </div>
+          <div class="advantage-card">
+            <div class="advantage-card__icon">📋</div>
+            <h3 class="advantage-card__title">Предзаказ = ноль списаний</h3>
+            <p class="advantage-card__text">Печём ровно столько, сколько заказали. Свежесть без перепроизводства</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Хиты продаж -->
+    <section class="section" style="background: var(--cream);">
+      <div class="container">
+        <h2 class="section__title">Хиты продаж</h2>
+        <p class="section__subtitle">Самые популярные позиции нашей пекарни</p>
+        <div class="catalog-grid" id="hits-grid">
+          <!-- Рендерится через JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Как работает предзаказ -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title">Как работает предзаказ</h2>
+        <p class="section__subtitle">Три простых шага до свежего хлеба утром</p>
+        <div class="steps">
+          <div class="step">
+            <div class="step__number">1</div>
+            <h3 class="step__title">Выбираете до 20:00</h3>
+            <p class="step__text">Добавьте товары в корзину и оформите заказ на завтра. Укажите удобный слот доставки.</p>
+          </div>
+          <div class="step">
+            <div class="step__number">2</div>
+            <h3 class="step__title">Печём ночью</h3>
+            <p class="step__text">Наш пекарь начинает работу в 4 утра. Ваш заказ будет готов к выбранному времени.</p>
+          </div>
+          <div class="step">
+            <div class="step__number">3</div>
+            <h3 class="step__title">Привозим к утру</h3>
+            <p class="step__text">Курьер доставит тёплый хлеб к вашей двери в выбранный слот. Или заберите сами.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Промо подписки -->
+    <section class="section">
+      <div class="container">
+        <div class="subscription-promo">
+          <h2 class="subscription-promo__title">🍞 Хлебная карта — подписка на свежий хлеб</h2>
+          <p class="subscription-promo__text">Платите раз в месяц и получайте свежий хлеб по графику. Экономия до 32%. Можно поставить на паузу в любой момент.</p>
+          <a href="subscription.html" class="btn btn--primary btn--large" style="background: white; color: var(--green);">Узнать подробнее</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Зоны доставки -->
+    <section class="section" style="background: var(--cream);">
+      <div class="container">
+        <h2 class="section__title">Зоны доставки</h2>
+        <p class="section__subtitle">Доставляем по следующим улицам района. Стоимость — 100 ₽</p>
+        <div class="delivery-zones">
+          <div class="delivery-zones__list" id="zones-list">
+            <!-- Рендерится через JS -->
+          </div>
+          <p style="margin-top: 16px; color: var(--gray); font-size: 0.9rem;">
+            📍 Не нашли свою улицу? Позвоните нам — возможно, мы сможем организовать доставку. Самовывоз доступен по адресам: ул. Пекарская, 12 и ТЦ «Свежий», 1 этаж.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title">Что говорят наши гости</h2>
+        <div class="reviews">
+          <div class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">«Наконец-то нашла нормальный хлеб на закваске рядом с домом! Корочка хрустящая, мякиш с кислинкой — как в детстве у бабушки. Заказываю каждую неделю.»</p>
+            <p class="review-card__author">— Анна, ул. Садовая</p>
+          </div>
+          <div class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">«Оформил подписку "Ежедневно" — каждое утро курьер привозит свежий хлеб. Жена счастлива, дети едят с удовольствием. Экономия ощутимая!»</p>
+            <p class="review-card__author">— Дмитрий, ул. Парковая</p>
+          </div>
+          <div class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">«Берём круассаны для нашей кофейни уже третий месяц. Гости всегда спрашивают, где мы их покупаем. Качество стабильное, доставка вовремя.»</p>
+            <p class="review-card__author">— Мария, кофейня «Зёрна»</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <h4 class="footer__title">Тёплый Мякиш</h4>
+          <p style="opacity: 0.8; font-size: 0.9rem;">Мини-пекарня с доставкой. Печём с любовью каждое утро с 2024 года.</p>
+          <div class="footer__socials">
+            <a href="#" class="footer__social-btn" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+            </a>
+            <a href="#" class="footer__social-btn" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            </a>
+            <a href="#" class="footer__social-btn" aria-label="ВКонтакте">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.391 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.862-.525-2.049-1.714-1.033-1.01-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.12-5.339-3.202-2.17-3.042-2.763-5.32-2.763-5.793 0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.678.862 2.49 2.303 4.675 2.896 4.675.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.744c.373 0 .508.203.508.643v3.473c0 .372.17.508.271.508.22 0 .407-.136.813-.542 1.253-1.406 2.15-3.574 2.15-3.574.119-.254.322-.491.762-.491h1.744c.525 0 .644.27.525.643-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.049.17.474-.085.72-.576.72z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__title">Навигация</h4>
+          <a href="index.html" class="footer__link">Главная</a>
+          <a href="catalog.html" class="footer__link">Каталог</a>
+          <a href="subscription.html" class="footer__link">Подписка</a>
+          <a href="about.html" class="footer__link">О нас</a>
+          <a href="faq.html" class="footer__link">FAQ</a>
+          <a href="cart.html" class="footer__link">Корзина</a>
+        </div>
+        <div>
+          <h4 class="footer__title">Контакты</h4>
+          <p style="opacity: 0.8; font-size: 0.9rem; margin-bottom: 8px;">📍 ул. Пекарская, 12</p>
+          <p style="opacity: 0.8; font-size: 0.9rem; margin-bottom: 8px;">📞 <a href="tel:+74951234567" style="color: var(--crumb);">+7 (495) 123-45-67</a></p>
+          <p style="opacity: 0.8; font-size: 0.9rem; margin-bottom: 8px;">✉️ <a href="mailto:hello@teplymyakish.ru" style="color: var(--crumb);">hello@teplymyakish.ru</a></p>
+          <p style="opacity: 0.8; font-size: 0.9rem;">🕐 Ежедневно 07:00–21:00</p>
+        </div>
+        <div>
+          <h4 class="footer__title">Информация</h4>
+          <a href="privacy.html" class="footer__link">Политика конфиденциальности</a>
+          <a href="faq.html" class="footer__link">Возврат и обмен</a>
+          <a href="about.html" class="footer__link">О компании</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2024–2025 «Тёплый Мякиш». Все права защищены. Учебный проект.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Скрипты -->
+  <script src="js/data.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script>
+    // Рендер хитов продаж и зон доставки на главной
+    document.addEventListener('DOMContentLoaded', function() {
+      // Хиты продаж
+      var hitsGrid = document.getElementById('hits-grid');
+      if (hitsGrid && window.PRODUCTS) {
+        var hits = window.PRODUCTS.filter(function(p) {
+          return p.badges.indexOf('Хит') !== -1;
+        }).slice(0, 4);
+
+        hits.forEach(function(product) {
+          var card = createProductCard(product);
+          hitsGrid.appendChild(card);
+        });
+      }
+
+      // Зоны доставки
+      var zonesList = document.getElementById('zones-list');
+      if (zonesList && window.DELIVERY_ZONES) {
+        window.DELIVERY_ZONES.forEach(function(street) {
+          var item = document.createElement('div');
+          item.className = 'delivery-zones__item';
+          item.textContent = street;
+          zonesList.appendChild(item);
+        });
+      }
+    });
+
+    /**
+     * Создать карточку товара для главной страницы
+     */
+    function createProductCard(product) {
+      var card = document.createElement('div');
+      card.className = 'product-card';
+
+      var badgesHtml = '';
+      if (product.badges && product.badges.length > 0) {
+        badgesHtml = '<div class="product-card__badges">';
+        product.badges.forEach(function(badge) {
+          var cls = 'badge ';
+          if (badge === 'Хит') cls += 'badge--hit';
+          else if (badge === 'Новинка') cls += 'badge--new';
+          else if (badge === 'На закваске') cls += 'badge--sourdough';
+          else if (badge === 'Без сахара') cls += 'badge--sugarfree';
+          badgesHtml += '<span class="' + cls + '">' + badge + '</span>';
+        });
+        badgesHtml += '</div>';
+      }
+
+      var fallbackSvg = 'data:image/svg+xml,' + encodeURIComponent(
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none">' +
+        '<rect width="200" height="150" fill="#F7EFE3"/>' +
+        '<text x="100" y="75" text-anchor="middle" dominant-baseline="middle" font-size="40">🍞</text>' +
+        '</svg>'
+      );
+
+      card.innerHTML =
+        '<img class="product-card__image" src="' + product.image + '" alt="' + product.name + '" onerror="this.onerror=null;this.src=\'' + fallbackSvg + '\';">' +
+        '<div class="product-card__body">' +
+          badgesHtml +
+          '<h3 class="product-card__name">' + product.name + '</h3>' +
+          '<p class="product-card__weight">' + product.weight + ' ' + product.unit + '</p>' +
+          '<div class="product-card__footer">' +
+            '<span class="product-card__price">' + Cart.formatPrice(product.price) + '</span>' +
+            '<button class="btn btn--primary btn--small" data-add-to-cart="' + product.id + '">В корзину</button>' +
+          '</div>' +
+        '</div>';
+
+      // Обработчик кнопки «В корзину»
+      var addBtn = card.querySelector('[data-add-to-cart]');
+      addBtn.addEventListener('click', function() {
+        Cart.addToCart(product.id, 1, false);
+        App.showToast('«' + product.name + '» добавлен в корзину', {
+          type: 'success',
+          btnText: 'В корзину',
+          btnAction: function() { window.location.href = 'cart.html'; }
+        });
+      });
+
+      return card;
+    }
+  </script>
+</body>
+</html>
