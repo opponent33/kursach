@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хлебная карта — подписка на хлеб | Тёплый Мякиш</title><meta name="description" content="Выберите удобный график доставки свежего хлеба и экономьте на регулярных покупках."><link rel="icon" type="image/svg+xml" href="images/favicon.svg"><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="header"><div class="header__inner container">
+<a href="index.html" class="header__logo"><span aria-hidden="true">🥖</span><span>Тёплый Мякиш</span></a>
+<nav class="header__nav" aria-label="Основная навигация">
+<a class="header__nav-link" href="index.html">Главная</a><a class="header__nav-link" href="catalog.html">Каталог</a><a class="header__nav-link" href="subscription.html">Подписка</a><a class="header__nav-link" href="about.html">О нас</a><a class="header__nav-link" href="faq.html">FAQ</a>
+</nav><div class="header__actions"><a class="header__phone" href="tel:+74951234567">+7 (495) 123-45-67</a>
+<a href="cart.html" class="header__cart-btn" aria-label="Корзина"><span aria-hidden="true">🛒</span><span class="header__cart-count">0</span></a>
+<button class="burger" aria-label="Открыть меню" aria-expanded="false"><span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span></button></div></div></header>
+<div class="mobile-menu" role="dialog" aria-label="Меню навигации"><div class="mobile-menu__panel"><button class="mobile-menu__close" aria-label="Закрыть меню">✕</button>
+<a class="mobile-menu__link" href="index.html">Главная</a><a class="mobile-menu__link" href="catalog.html">Каталог</a><a class="mobile-menu__link" href="subscription.html">Подписка</a><a class="mobile-menu__link" href="about.html">О нас</a><a class="mobile-menu__link" href="faq.html">FAQ</a><a class="mobile-menu__link" href="cart.html">Корзина</a></div></div>
+<main>
+<div class="container section"><h1 class="section__title">Хлебная карта</h1><p class="section__subtitle">Свежий хлеб по расписанию — без повторных заказов и лишних забот.</p>
+<div class="advantages">
+<article class="advantage-card"><h2>Через день</h2><p class="product-card__price">2 190 ₽/мес.</p><p>15 ремесленных хлебов за месяц. Около 146 ₽ за буханку.</p><button class="btn btn--primary" data-plan="every-other">Выбрать тариф</button></article>
+<article class="advantage-card" style="border:2px solid var(--crust)"><span class="badge badge--hit">Популярный</span><h2>Ежедневно</h2><p class="product-card__price">3 890 ₽/мес.</p><p>30 ремесленных хлебов. Около 130 ₽ за буханку.</p><button class="btn btn--primary" data-plan="daily">Выбрать тариф</button></article>
+<article class="advantage-card"><h2>Семейный</h2><p class="product-card__price">4 290 ₽/мес.</p><p>Хлеб через день и два круассана по субботам.</p><button class="btn btn--primary" data-plan="family">Выбрать тариф</button></article></div>
+<section class="section"><h2>Посчитайте выгоду</h2><div class="filters"><label for="weekly-bread">Сколько буханок покупаете в неделю?</label><input id="weekly-bread" class="form-input" type="number" min="1" max="30" value="4"><label for="calc-plan">Тариф</label><select id="calc-plan" class="form-select"><option value="2190">Через день — 2 190 ₽</option><option value="3890">Ежедневно — 3 890 ₽</option><option value="4290">Семейный — 4 290 ₽</option></select><p id="saving-result" aria-live="polite"></p></div></section>
+<section class="section"><h2>Оставить заявку</h2><form id="subscription-form" class="filters">
+<div class="form-group"><label for="sub-plan">Тариф</label><select class="form-select" id="sub-plan" name="plan" required><option value="Через день">Через день</option><option value="Ежедневно">Ежедневно</option><option value="Семейный">Семейный</option></select></div>
+<div class="form-group"><label for="sub-date">Дата старта</label><input class="form-input" id="sub-date" name="date" type="date" required></div>
+<div class="form-group"><label for="sub-slot">Время доставки</label><select class="form-select" id="sub-slot" name="slot"><option>08:00–10:00</option><option>10:00–12:00</option><option>16:00–18:00</option><option>18:00–20:00</option></select></div>
+<div class="form-group"><label for="sub-address">Адрес доставки</label><input class="form-input" id="sub-address" name="address" required></div>
+<div class="form-group"><label for="sub-name">Имя</label><input class="form-input" id="sub-name" name="name" required></div>
+<div class="form-group"><label for="sub-phone">Телефон</label><input class="form-input" id="sub-phone" name="phone" type="tel" placeholder="+7 900 000-00-00" required></div>
+<div class="form-group"><label for="sub-email">Email</label><input class="form-input" id="sub-email" name="email" type="email" required></div>
+<div class="form-group"><label for="sub-comment">Комментарий</label><textarea class="form-textarea" id="sub-comment" name="comment"></textarea></div>
+<label class="form-checkbox"><input type="checkbox" required><span>Согласен(на) на обработку персональных данных по <a href="privacy.html">политике конфиденциальности</a>.</span></label>
+<button class="btn btn--primary" type="submit">Отправить заявку</button><p id="subscription-message" aria-live="polite"></p><small>Оплата онлайн не производится. Менеджер подтвердит заявку и пришлёт ссылку на оплату.</small></form></section>
+<section class="section"><h2>Частые вопросы о подписке</h2><details><summary>Можно ли поставить подписку на паузу?</summary><p>Да, предупредите менеджера минимум за сутки.</p></details><details><summary>Можно ли пропустить день?</summary><p>Да, пропуск согласуется заранее и переносится на другой день.</p></details><details><summary>Можно ли поменять сорт хлеба?</summary><p>Да, сообщите пожелание менеджеру до формирования графика.</p></details></section></div>
+</main>
+<footer class="footer"><div class="container"><div class="footer__inner">
+<div><h4 class="footer__title">Тёплый Мякиш</h4><p>Мини-пекарня с доставкой. Печём каждое утро.</p></div>
+<div><h4 class="footer__title">Навигация</h4><a class="footer__link" href="catalog.html">Каталог</a><a class="footer__link" href="subscription.html">Подписка</a><a class="footer__link" href="about.html">О нас</a><a class="footer__link" href="faq.html">FAQ</a></div>
+<div><h4 class="footer__title">Контакты</h4><p>ул. Пекарская, 12</p><p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p><p>Ежедневно 07:00–21:00</p></div>
+<div><h4 class="footer__title">Информация</h4><a class="footer__link" href="privacy.html">Политика обработки данных</a><a class="footer__link" href="cart.html">Корзина</a></div>
+</div><div class="footer__bottom"><p>© 2026 «Тёплый Мякиш». Учебный проект.</p></div></div></footer>
+
+<script src="js/data.js" defer></script><script src="js/storage.js" defer></script><script src="js/cart.js" defer></script><script src="js/main.js" defer></script>
+<script src="js/subscription.js" defer></script></body></html>
